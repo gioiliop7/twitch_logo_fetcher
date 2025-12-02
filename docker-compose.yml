@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  twitch-api:
+    build: .
+    container_name: twitch-api
+    ports:
+      - "8084:8080"
+    env_file:
+      - .env
